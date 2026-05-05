@@ -1,0 +1,71 @@
+/* --- Logo --- */
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-container img {
+    height: 80px;
+    width: auto;
+    display: block;
+}
+
+.brand-text {
+    border-left: 2px solid #ccc;
+    padding-left: 10px;
+    font-weight: bold;
+    color: var(--guinda);
+}
+
+/* --- Hero Section --- */
+.hero {
+    position: relative;
+    z-index: 1;
+    height: 60vh;
+    min-height: 400px;
+    background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)),
+        url('IMG/INICIO.png') no-repeat center center/cover;
+    display: flex;
+    align-items: center;
+    padding-left: 10%;
+    color: white;
+}
+
+.btn-main {
+    background: white;
+    color: #333;
+    padding: 12px 30px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    margin-top: 20px;
+}
+
+.hero-content h1 {
+    font-size: 2.5rem;
+    padding: 0 20px;
+    color: white;
+    /* --- AÑADE ESTO --- */
+    max-width: 500px;
+    /* Ajusta este número según el largo de tus frases */
+    line-height: 1.2;
+    /* Para que las líneas no estén muy pegadas */
+    word-wrap: break-word;
+}
+
+
+/* --- ADAPTACIÓN MÓVIL (Media Queries) --- */
+@media (max-width: 768px) {
+    .hero {
+        height: 40vh;
+        /* Más pequeño en móviles */
+    }
+
+    .hero-content h1 {
+        font-size: 1.5rem;
+        /* Texto más pequeño para que no se corte */
+        line-height: 1.2;
+    }
+}

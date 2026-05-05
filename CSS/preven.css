@@ -1,0 +1,196 @@
+:root {
+    --primary-blue: #1a2b3c;
+    --accent-orange: #98224e;
+    --bg-light: #f4f7f6;
+    --text-dark: #333;
+    --white: #ffffff;
+    --orange: #e67e22;
+}
+
+.hers-content h1 {
+    font-size: 2.5rem;
+    max-width: 500px;
+    line-height: 1.1;
+    text-transform: uppercase;
+}
+
+/* Main Content Grid */
+.containers {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+    padding: 2rem 5%;
+}
+
+/* Section Cards */
+.section-title {
+    grid-column: span 2;
+    border-bottom: 2px solid var(--orange);
+    padding-bottom: 5px;
+    margin-top: 20px;
+    text-transform: uppercase;
+    font-size: 1.1rem;
+}
+
+.grid-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+.card {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.card i {
+    font-size: 2rem;
+    color: var(--accent-orange);
+    margin-bottom: 10px;
+}
+
+.card h4 {
+    margin: 5px 0;
+    font-size: 0.9rem;
+}
+
+.card p {
+    font-size: 0.8rem;
+    color: #666;
+}
+
+/* Sidebar - Consejos */
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.info-box {
+    background: #fff;
+    border-left: 5px solid var(--accent-orange);
+    padding: 15px;
+    border-radius: 4px;
+}
+
+.info-box h3 {
+    margin-top: 0;
+    font-size: 1rem;
+    color: var(--primary-blue);
+}
+
+.info-box ul {
+    padding-left: 20px;
+    font-size: 0.85rem;
+}
+
+/* Ajuste para las imágenes de la galería */
+.galeria-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    /* Ajusta la imagen al cuadro sin deformarla */
+    display: block;
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+
+/* EL EFECTO: AL PASAR EL MOUSE (HOVER) */
+.video-thumb:hover {
+    transform: scale(1.15);
+    /* Crece un 15% (ajústalo a tu gusto, ej: 1.2 es 20%) */
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+    /* Sombra más fuerte para dar profundidad */
+    z-index: 10;
+    /* Se pone por encima de las otras imágenes */
+}
+
+.video-thumb:hover .galeria-img {
+    transform: scale(1.05);
+    /* Efecto de zoom suave al pasar el mouse */
+}
+
+/* Video Gallery */
+.video-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+/* Ajuste para que los iframes ocupen todo el espacio del thumb */
+.video-thumb {
+    aspect-ratio: 16/9;
+    background: #000;
+    border-radius: 5px;
+    overflow: hidden;
+    /* Para que el video respete los bordes redondeados */
+    position: relative;
+}
+
+.video-thumb iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* Si prefieres que sigan siendo enlaces que se abren en otra pestaña con icono: */
+.video-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    text-decoration: none;
+    color: white;
+    transition: background 0.3s;
+}
+
+.video-link:hover {
+    background: rgba(152, 34, 78, 0.5);
+    /* Color guinda con transparencia al pasar el mouse */
+}
+
+.play-btn {
+    color: white;
+    font-size: 1.5rem;
+    opacity: 0.8;
+}
+
+/* --- AJUSTES PARA MÓVILES --- */
+
+@media (max-width: 768px) {
+    .containers {
+        /* Cambia a una sola columna: el sidebar baja automáticamente */
+        grid-template-columns: 1fr;
+        padding: 1rem 3%;
+    }
+
+    .section-title {
+        /* En móviles ocupa solo su columna */
+        grid-column: span 1;
+    }
+
+    .grid-cards {
+        /* Fuerza que las cards se muestren exactamente de 2 en 2 */
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .hers-content h1 {
+        font-size: 1.8rem;
+        text-align: center;
+        margin: 0 auto;
+    }
+
+    .card {
+        padding: 10px;
+    }
+
+    .card h4 {
+        font-size: 0.8rem;
+    }
+}

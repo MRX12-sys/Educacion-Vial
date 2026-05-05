@@ -1,0 +1,190 @@
+/* CONTENEDOR PRINCIPAL */
+.contenedor-padre {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* COLUMNA IZQUIERDA */
+.columna-izquierda {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* PANELES */
+.panel {
+    width: 220px;
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* PERFILES */
+.perfil {
+    margin-bottom: 20px;
+}
+
+.perfil img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: 50% 20%;
+    border: 5px solid #fff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 15px;
+}
+
+.perfile img {
+    width: 80px;
+    height: 90px;
+    border-radius: 50%;
+    object-fit: contain;
+}
+
+.perfil p {
+    margin: 5px 0;
+    font-weight: bold;
+}
+
+.perfil small {
+    color: #666;
+    font-size: 12px;
+}
+
+.web {
+    text-decoration: none;
+    color: #666;
+    font-size: 12px;
+}
+
+/* FORMULARIO */
+.form-container {
+    background: #ffffff;
+    padding: 40px;
+    width: 100%;
+    max-width: 500px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+    border-top: 8px solid #98224e;
+}
+
+/* TEXTOS */
+.form-container h2 {
+    text-align: center;
+    color: #98224e;
+    margin-bottom: 15px;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.form-container p {
+    text-align: center;
+    font-size: 15px;
+    color: #666;
+    margin-bottom: 30px;
+    line-height: 1.5;
+}
+
+/* INPUTS */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #333;
+    font-size: 14px;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #e1e1e1;
+    border-radius: 10px;
+    outline: none;
+    font-size: 15px;
+    color: #333;
+    transition: 0.3s;
+    box-sizing: border-box;
+}
+
+input:focus,
+textarea:focus {
+    border-color: #98224e;
+    box-shadow: 0 0 8px rgba(152, 34, 78, 0.15);
+}
+
+textarea {
+    resize: none;
+    min-height: 120px;
+}
+
+/* BOTÓN */
+.btn-enviar {
+    width: 100%;
+    background: #98224e;
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* ========================= */
+/* 📱 RESPONSIVE (CLAVE) */
+/* ========================= */
+@media (max-width: 900px) {
+
+    .contenedor-padre {
+        flex-direction: column;
+        align-items: center;
+        padding-left: 1.5cm;
+        padding-right: 1.5cm;
+    }
+
+    /* ORDEN */
+    .bloque-formulario {
+        order: 1;
+    }
+
+    .bloque-izquierda {
+        order: 2;
+    }
+
+    .bloque-creadores {
+        order: 3;
+    }
+
+    /* CREADORES EN GRID */
+    .lado-izquierdo {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 15px;
+        justify-items: center;
+    }
+
+    .lado-izquierdo h3 {
+        grid-column: 1 / -1;
+        text-align: center;
+    }
+
+    .lado-izquierdo .perfil:nth-child(4) {
+        grid-column: 1 / -1;
+        justify-self: center;
+    }
+}

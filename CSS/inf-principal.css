@@ -1,0 +1,152 @@
+.educacion-vial {
+    padding: 50px;
+    background: #f5f5f5;
+}
+
+.contenido-educacion {
+    display: flex;
+    gap: 40px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* TEXTO */
+.texto-educacion {
+    flex: 3;
+}
+
+.texto-educacion h2 {
+    margin-top: 20px;
+}
+
+.texto-educacion p {
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+/* LADO DERECHO */
+.lado-derecho {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* PUBLICIDAD */
+.card-publicidad {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.card-publicidad img {
+    width: 70%;
+    border-radius: 10px;
+    margin: 10px 0;
+}
+
+
+
+/* REDES */
+.card-redes {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.card-redes a {
+    display: block;
+    padding: 10px;
+    text-decoration: none;
+    color: black;
+    border-bottom: 1px solid #ddd;
+}
+
+.card-redes a i {
+    margin-right: 10px;
+}
+
+/* FOOTER */
+.footer {
+    background: #98224e;
+    color: white;
+    text-align: center;
+    padding: 1px;
+}
+
+/* ========================= */
+/* RESPONSIVE PARA MOVILES 📱 */
+/* ========================= */
+
+@media (max-width: 1024px) {
+    .educacion-vial {
+        padding: 30px;
+    }
+
+    .contenido-educacion {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .lado-derecho {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .card-publicidad,
+    .card-redes {
+        width: 90%;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .educacion-vial {
+        padding: 20px;
+    }
+
+    .texto-educacion h2 {
+        font-size: 20px;
+    }
+
+    .texto-educacion p {
+        font-size: 15px;
+    }
+
+    .card-publicidad img {
+        width: 50%;
+    }
+
+    .lado-derecho {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .educacion-vial {
+        padding: 15px;
+    }
+
+    .texto-educacion h2 {
+        font-size: 18px;
+    }
+
+    .texto-educacion p {
+        font-size: 14px;
+    }
+
+    .card-publicidad,
+    .card-redes {
+        padding: 15px;
+    }
+
+    .footer {
+        font-size: 14px;
+        padding: 8px;
+    }
+}

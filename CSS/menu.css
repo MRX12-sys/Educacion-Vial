@@ -1,0 +1,148 @@
+/* HEADER GENERAL */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #f4f4f4;
+    padding: 10px 20px;
+}
+
+
+/* MENU */
+nav {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    /* centra el menú en la zona roja */
+    margin: 0 40px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #7a0f2d;
+    font-weight: bold;
+    display: inline-block;
+    transition: transform 0.3s ease;
+}
+
+nav ul li a:hover {
+    transform: scale(1.1);
+    color: #a3163d;
+}
+
+/* BUSCADOR */
+.search-box {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+/* BOTON MENU */
+.menu-toggle {
+    display: none;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+/* SUB NAV */
+.sub-nav {
+    background: var(--guinda);
+    color: white;
+    text-align: center;
+    padding: 25px 0;
+    font-size: 19px;
+}
+
+.sub-nav a {
+    margin: 0 15px;
+    cursor: pointer;
+    opacity: 0.9;
+    /* Añade estas líneas: */
+    color: white;
+    /* Asegura que el texto sea blanco */
+    text-decoration: none;
+    /* Quita el subrayado automático */
+    transition: opacity 0.3s;
+    /* Hace que el cambio de brillo sea suave */
+    display: inline-block;
+    /* Mejora el área de clic */
+}
+
+.sub-nav a:hover {
+    opacity: 1;
+    /* Se ilumina al pasar el mouse */
+    text-decoration: underline;
+    /* Opcional: añade subrayado solo al pasar el mouse */
+}
+
+/* Oculto por defecto */
+.menu-toggle {
+    display: none;
+    font-size: 28px;
+    cursor: pointer;
+    color: #7a0f2d;
+    padding: 10px;
+}
+
+
+
+/* CELULARES */
+@media (max-width: 768px) {
+
+    header {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        position: relative;
+    }
+
+    .menu-toggle {
+        display: block;
+        position: absolute;
+        top: 10px;
+        right: 15px;
+        /* 🔴 ahora está del lado derecho */
+    }
+
+    .logo-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-top: 10px;
+    }
+
+    nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: #f4f4f4;
+        flex-direction: column;
+        text-align: center;
+        box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+        z-index: 1000;
+    }
+
+    nav.active {
+        display: flex;
+    }
+
+    nav ul {
+        flex-direction: column;
+        padding: 20px 0;
+        gap: 15px;
+    }
+
+    .search-box {
+        display: none;
+    }
+}

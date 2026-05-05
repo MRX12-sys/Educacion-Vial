@@ -1,0 +1,76 @@
+.search-box {
+    width: 300px;
+    height: 35px;
+    border: 3px solid #98224e;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    background: #f5f5f5;
+    font-family: Arial, sans-serif;
+}
+
+/* icono */
+.search-box .icon {
+    color: #98224e;
+    font-size: 28px;
+    padding: 0 25px;
+}
+
+/* input */
+.search-box input {
+    border: none;
+    outline: none;
+    background: transparent;
+    flex: 1;
+    font-size: 16px;
+    padding: 10px;
+    color: #333;
+}
+
+/* botón */
+.search-box button {
+    background: #98224e;
+    color: white;
+    border: none;
+    height: 100%;
+    padding: 0 30px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 0 40px 40px 0;
+    transition: 0.3s;
+}
+
+/* hover */
+.search-box button:hover {
+    background: #7a1b3d;
+}
+
+/* efecto focus */
+.search-box:focus-within {
+    box-shadow: 0 0 8px rgba(152, 34, 78, 0.5);
+}
+/* 📱 AJUSTE PARA TELÉFONOS */
+@media (max-width: 768px) {
+
+    .search-box {
+        width: 90%;           /* ocupa casi toda la pantalla */
+        height: 40px;
+        margin: 10px auto;    /* centrado */
+    }
+
+    .search-box .icon {
+        font-size: 20px;
+        padding: 0 10px;
+    }
+
+    .search-box input {
+        font-size: 14px;
+        padding: 5px;
+    }
+
+    .search-box button {
+        padding: 0 15px;
+        font-size: 14px;
+    }
+}

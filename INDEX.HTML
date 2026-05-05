@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tancanhuitz por la Vía Segura</title>
+    <link rel="icon" href="IMG/icon.png">
+    <!--<title="la carretera iconos"-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--<Estos son todos los estilos css de la paguina web"-->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="CSS/variables.css">
+    <link rel="stylesheet" href="CSS/menu.css">
+    <link rel="stylesheet" href="CSS/cards.css">
+    <link rel="stylesheet" href="CSS/responsive.css">
+    <link rel="stylesheet" href="CSS/BUSCADOR.CSS">
+    <link rel="stylesheet" href="CSS/inf-principal.css">
+    <link rel="stylesheet" href="CSS/preven.css">
+    <link rel="stylesheet" href="CSS/reglamento.css">
+    <link rel="stylesheet" href="CSS/señaleticas.css">
+    <link rel="stylesheet" href="CSS/zonas.css">
+    <link rel="stylesheet" href="CSS/contactos.css">
+    <link rel="stylesheet" href="CSS/BOTONARRIBA.CSS">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo-container">
+            <img src="IMG/LOGO.png" alt="Logo CDMX">
+            <div class="brand-text">Tancanhuitz <br>por la Vía Segura</div>
+        </div>
+
+        <div class="menu-toggle" id="mobile-menu">
+            <i class="fas fa-bars"></i>
+        </div>
+        <nav id="nav-menu">
+            <ul>
+                <li><a href="javascript:void(0)" onclick="irAInicio()">Inicio</a></li>
+                <li><a href="javascript:void(0)" onclick="cargarContenido('preventivas.html')">Medidas Preventivas</a>
+                </li>
+                <li><a href="javascript:void(0)" onclick="cargarContenido('reglamento.html')">Reglamento</a></li>
+                <li><a href="javascript:void(0)" onclick="cargarContenido('senaletica.html')">Señaléticas</a></li>
+                <li><a href="javascript:void(0)" onclick="cargarContenido('zonas-riesgo.html')">Zonas de Riesgo</a></li>
+                <li> <a href="javascript:void(0)" onclick="cargarContenido('contacto.html')">Contacto</a></li>
+            </ul>
+        </nav>
+
+
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Buscar...">
+            <button onclick="buscar()">
+                <i class="fas fa-search"></i>
+            </button>
+        </div>
+
+    </header>
+
+    <div class="sub-nav">
+    </div>
+
+    <section class="hero" id="hero-banner">
+        <div class="hero-content">
+            <h1>¡Bienvenido a tu Espacio de Formación Vial!</h1>
+            <div class="boton-wrapper" style="min-height: 50px; margin-top: 20px;">
+                <a href="https://www.google.com/maps/place/Tancanhuitz+de+Santos,+San+Luis+Potos%C3%AD" class="btn-main"
+                    target="_blank" rel="noopener noreferrer" style="display: none;">
+                    Maps de Tancanhuitz
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <div id="main-content">
+
+        <!-- SECCIÓN INFORMACIÓN EDUCACIÓN VIAL -->
+        <section class="educacion-vial">
+
+            <div class="contenido-educacion">
+
+                <!-- INFORMACIÓN IZQUIERDA -->
+                <div class="texto-educacion">
+
+                    <h2>¿Qué es la Educación Vial?</h2>
+                    <p>
+                        La educación vial es el proceso de adquisición, desarrollo integración de las capacidades o
+                        competencias destinadas a promover la seguridad en el tránsito, mejorar las relaciones y
+                        comductas viales, proteger el medioambiente y prevenir los siniestros de las vias. Es un proceso
+                        permanente de instrucción y aprendizaje en materia de seguridad vial y promoción de una "Cultura
+                        Vial"
+                        en la sociedad, que incluye a las estrategias de prevención, politicas de precaución y normas
+                        leglaes en la materia.
+                    </p>
+
+                    <h2>¿Por qué es importante?</h2>
+                    <p>
+                        La Educación Vial es fundamental para prevenir accidentes, salvar vidas y mejorar la convencia
+                        en los espacios publicos al enseñar normas, valores y conductas responsables a conductoes,
+                        peatones, motociclistas y pasajeros. Su objetivo principal es reducir los siniestros de tránsito
+                        causados mayormente por errores humanos. Estos pueden incluir: <b>Prevención de Siniestros y
+                            Protección de Vidas, Creación de una Cultura de Convevencia, Adquisición de Habitos Seguros,
+                            Responsabilidad Compartida y la Formación de Ciudadanos Responsables.</b>
+                    </p>
+
+                    <h2>¿Sabes cómo funciona la educación vial?</h2>
+                    <p>
+                        A menudo pensamos que la educación vial se trata unicamente de memorizar qué significa cada
+                        color del semaforo o saer de memoria los limites de velocidad. Sin embargo, su funcionamiento va
+                        mucho más alla de las reglas escritas: es un sistema vivo de <b>convivencia, empatia y
+                            responsabilidad compartida </b> en la vía pública.
+                    </p>
+                    <p>
+                        La educación vial funciona en el momento en que comprendemos que la calle es un espacio de
+                        todos. Se activa cuando el conductor cede el paso, cuando un motociclista decide usar el casco
+                        correctamente, o cuando un peaton cruza por las zonas designadas. Es la herramienta principal
+                        que nos permite anticipar peligros, tomar decisiones inteligentes y garantizar que cada
+                        trayecto, ya sea corto o largo, termine con bien. En resumen, no funciona a través del miedo a
+                        una multa, sino a través del respeto y el deseo de proteger nuestea vida y la de nuestra
+                        comunidad.
+                    </p>
+                    <p>
+                        Para ayudarte a formar parte de esta cultura de cuidado mutuo, <b>en esta página encontrarás
+                            información fundamental acerca de las medidas preventivas, el Reglamento de Tránsito, la
+                            interpretación correcta de las señaleticas, la identificación de zonas de riesgo y demás
+                            recursos</b> que te convertirán en un usuario responsable y seguro en la vía.
+                    </p>
+
+                </div>
+
+                <!-- LADO DERECHO -->
+                <div class="lado-derecho">
+
+                    <!-- IMAGEN / PUBLICIDAD -->
+                    <div class="card-publicidad">
+                        <h3>Programa de Educación Vial</h3>
+
+                        <img src="IMG/ANUNCIO.png" alt="Educación vial">
+
+                        <p>
+                            Aprende sobre seguridad vial y contribuye a una cultura de prevención
+                            en Tancanhuitz, S.L.P.
+                        </p>
+                    </div>
+
+                    <!-- REDES -->
+                    <div class="card-redes">
+
+                        <h3>Síguenos:</h3>
+                        <a href="https://www.facebook.com/share/1D4qfzMPag/" target="_blank"><i
+                                class="fab fa-facebook"></i>
+                            Facebook</a>
+                        <h3>Visita estos Sitios de Interes:</h3>
+                        <a href="https://ayssamx.com/wp/?page_id=25411" target="_blank"><i
+                                class="fas fa-globe"></i>AYSSA Te señalamos
+                            el camino</a>
+                        <a href="https://salud.slp.gob.mx/?fbclid=IwVERDUARUfSJleHRuA2FlbQIxMABzcnRjBmFwcF9pZAwzNTA2ODU1MzE3MjgAAR7hTiY_hxdqV2sMaHL_95QbXUNhbg1meT1UMiDgZyoTGNJs8ezftGbNJTcsuw_aem_nZ40T0XAZcZ4ElH5MmrtpQ"
+                            target="_blank"><i class="fas fa-globe-americas"></i>POTOSÍ sin límites GOBIERNO DEL ESTADO
+                            2021-2027</a>
+                        <a href="https://www.ford.mx/blog/experto/ambulancia-camino-que-hacer-nov2020/"
+                            target="_blank"><i class="fas fa-globe-americas"></i>¿Qué hacer si circula un Vehículo de
+                            Emergencia
+                            en el Camino?</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- DERECHOS -->
+    <footer class="footer">
+        <p>© 2026 Tancanhuitz por la Vía Segura - Todos los Derechos Reservados</p>
+    </footer>
+
+
+    <!-- CONEXIÓN AL SCRIPT DE MENU QUE TENGO-->
+    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+    <script src="JAVA/BUSCADOR.JS"></script>
+    <script src="JAVA/MENU.JS"></script>
+    <script src="JAVA/navegacion.js"></script>
+    <script src="JAVA/hero-switcher.js"></script>
+    <script src="JAVA/CONFIG_IMAGENES.js"></script>
+    <script src="JAVA/imgsemales.js"></script>
+    <script src="JAVA/verimg.js"></script>
+    <script src="JAVA/BOTONARRIBA.JS"></script>
+
+    <div id="modalImagen" class="modal">
+        <span class="cerrar" onclick="cerrarImagen()">&times;</span>
+        <img class="modal-contenido" id="imgModal">
+    </div>
+    <button id="btnArriba" onclick="volverArriba()">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+</body>
+
+</html>
